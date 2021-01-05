@@ -1,4 +1,4 @@
-* Extract an ArkOS release zip into /roms/ports (or in the 'ports' folder inside your EASYROMS partition).
+* Extract an [ArkOS release zip](https://github.com/JohnnyonFlame/handheld-iortcw/releases) into /roms/ports (or in the 'ports' folder inside your EASYROMS partition).
 * Copy the following files and folders from your RTCW "main" folder into your iortcw "main" folder:
   - sp_pak0.pk3
   - sp_pak1.pk3
