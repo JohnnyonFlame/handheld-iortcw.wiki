@@ -8,4 +8,4 @@ The resulting image will be a fullscreen 640x480 *transparent* image that fits o
 
 ![example](https://i.imgur.com/Hta6t4c.png)
 
-Other contributions, such as ports to different handhelds, distributions, toolchains can be done by opening a PR. You can use [this script](SP/make-arkos.sh) as a reference on how to setup a deployed zip file with the necessary data.
+Other contributions, such as ports to different handhelds, distributions, toolchains can be done by opening a PR. You can use [this script](../SP/make-arkos.sh) as a reference on how to setup a deployed zip file with the necessary data.
