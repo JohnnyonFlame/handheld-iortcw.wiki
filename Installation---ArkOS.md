@@ -1,4 +1,5 @@
 * Extract an [ArkOS release zip](https://github.com/JohnnyonFlame/handheld-iortcw/releases/latest) into /roms/ports (or in the 'ports' folder inside your EASYROMS partition).
+* **DO NOT** copy the autoexec.cfg file or any other cfg file from your install over.
 * Copy the following files and folders from your RTCW "main" folder into your iortcw "main" folder:
   - sp_pak1.pk3
   - sp_pak2.pk3
