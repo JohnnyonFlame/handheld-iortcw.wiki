@@ -1,10 +1,9 @@
 * Extract an [ArkOS release zip](https://github.com/JohnnyonFlame/handheld-iortcw/releases/latest) into /roms/ports (or in the 'ports' folder inside your EASYROMS partition).
 * Copy the following files and folders from your RTCW "main" folder into your iortcw "main" folder:
-  - sp_pak0.pk3
   - sp_pak1.pk3
   - sp_pak2.pk3
   - sp_pak3.pk3
-  - sp_pak0.pk3
+  - sp_pak4.pk3
   - pak0.pk3
   - scripts/
 * If everything works, you should have an entry for Return to Castle Wolfenstein on your Ports menu.
