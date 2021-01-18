@@ -36,5 +36,5 @@ iortcw/iowolfsp.aarch64
 ```
 
 # Troubleshooting:
-### I can't control the game, but menus work fine!
-Delete the `wolfconfig.cfg` file in `/home/ark/.wolf/main/`.
+* Problem: I can't control the game, but menus work fine!
+* Solution: Delete the `wolfconfig.cfg` file in `/home/ark/.wolf/main/`.
